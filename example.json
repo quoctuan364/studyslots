@@ -1,0 +1,9 @@
+{
+  "start": "2026-12-07",
+  "daily_minutes": [50, 25, 50, 0, 50, 0, 0],
+  "tasks": [
+    {"name": "Biology diagrams", "due": "2026-12-08", "minutes": 50},
+    {"name": "Math practice", "due": "2026-12-08", "minutes": 50},
+    {"name": "History outline", "due": "2026-12-11", "minutes": 50}
+  ]
+}
